@@ -41,7 +41,7 @@ and **nothing mutates until a human approves it**.
 | --- | --- |
 | **Project** | ResolveAI — Enterprise AI Support Agent |
 | **Type** | Full-stack portfolio project (multi-tenant B2B support platform) |
-| **Original author** | Anurag Pandey (MIT) |
+| **Original author** | Anurag Pandey |
 | **Deployed & extended by** | Anurag Pandey |
 | **UI design** | [Stitch by Google](https://stitch.withgoogle.com) |
 | **Repository** | https://github.com/nikhilmaguwala/enterprise-ai-agent |
@@ -490,7 +490,7 @@ Open **http://localhost:3000**
 ## Public repo safety
 
 Secrets are **not** in git (`.env` and Firebase JSON are gitignored). CI runs gitleaks.  
-See [LICENSE](LICENSE) (MIT). Demo data is synthetic.
+See [LICENSE](LICENSE). Demo data is synthetic.
 
 <details>
 <summary>Pre-public audit checklist</summary>
