@@ -66,3 +66,4 @@ evals/reports/*.json
 local.db
 *.db
 .env.production
+.env.netlify
