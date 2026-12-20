@@ -36,6 +36,7 @@ class Settings(BaseSettings):
     r2_access_key_id: str = ""
     r2_secret_access_key: str = ""
     r2_bucket: str = "enterprise-ai-docs"
+    s3_region: str = ""
     object_storage_backend: Literal["filesystem", "r2", "s3", "firebase"] = "filesystem"
     object_storage_path: str = "./data/storage"
     firebase_storage_bucket: str = ""
