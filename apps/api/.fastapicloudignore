@@ -6,3 +6,6 @@ __pycache__/
 tests/
 alembic/versions/__pycache__/
 *.pyc
+local.db
+*.db
+.env
