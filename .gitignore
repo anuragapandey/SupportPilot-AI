@@ -65,3 +65,4 @@ evals/reports/*.json
 # local sqlite dev db
 local.db
 *.db
+.env.production
