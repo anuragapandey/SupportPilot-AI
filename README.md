@@ -41,7 +41,8 @@ and **nothing mutates until a human approves it**.
 | --- | --- |
 | **Project** | ResolveAI — Enterprise AI Support Agent |
 | **Type** | Full-stack portfolio project (multi-tenant B2B support platform) |
-| **Author** | Nikhil Maguwala |
+| **Original author** | Nikhil Maguwala (MIT) |
+| **Deployed & extended by** | Anurag Pandey |
 | **UI design** | [Stitch by Google](https://stitch.withgoogle.com) |
 | **Repository** | https://github.com/nikhilmaguwala/enterprise-ai-agent |
 | **Live web app** | https://enterprise-ai-support-agent.vercel.app |
@@ -65,7 +66,7 @@ ResolveAI is a **B2B customer-support platform** for e-commerce (demo domain: or
 | **Support agent** | Handles escalations in an inbox; approves or rejects risky actions |
 | **Admin** | Invites teammates, uploads knowledge docs, monitors jobs and evals |
 
-Built and deployed end-to-end by **[Nikhil Maguwala](#author)** — backend, AI agent, frontend, CI/CD, evals, and docs.
+Original project by **[Nikhil Maguwala](#author)** (MIT licensed). Deployed to production and extended by **Anurag Pandey**: S3-compatible object storage backend (Neon), Neon Postgres + Alembic setup, FastAPI Cloud API deployment and Netlify frontend deployment.
 
 ---
 
