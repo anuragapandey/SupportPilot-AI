@@ -41,7 +41,7 @@ and **nothing mutates until a human approves it**.
 | --- | --- |
 | **Project** | ResolveAI — Enterprise AI Support Agent |
 | **Type** | Full-stack portfolio project (multi-tenant B2B support platform) |
-| **Original author** | Nikhil Maguwala (MIT) |
+| **Original author** | Anurag Pandey (MIT) |
 | **Deployed & extended by** | Anurag Pandey |
 | **UI design** | [Stitch by Google](https://stitch.withgoogle.com) |
 | **Repository** | https://github.com/nikhilmaguwala/enterprise-ai-agent |
@@ -66,7 +66,7 @@ ResolveAI is a **B2B customer-support platform** for e-commerce (demo domain: or
 | **Support agent** | Handles escalations in an inbox; approves or rejects risky actions |
 | **Admin** | Invites teammates, uploads knowledge docs, monitors jobs and evals |
 
-Original project by **[Nikhil Maguwala](#author)** (MIT licensed). Deployed to production and extended by **Anurag Pandey**: S3-compatible object storage backend (Neon), Neon Postgres + Alembic setup, FastAPI Cloud API deployment and Netlify frontend deployment.
+Original project by **[Anurag Pandey](#author)** (MIT licensed). Deployed to production and extended by **Anurag Pandey**: S3-compatible object storage backend (Neon), Neon Postgres + Alembic setup, FastAPI Cloud API deployment and Netlify frontend deployment.
 
 ---
 
@@ -511,7 +511,7 @@ Rotate Neon, Qdrant, Groq, Brevo, and Firebase credentials after open-sourcing a
 
 ## Author
 
-**Nikhil Maguwala**
+**Anurag Pandey**
 
 Full-stack: system design · multi-tenant API · LangGraph agent · RAG · HITL approvals · Next.js UI · evals · CI/CD
 
